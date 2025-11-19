@@ -1,0 +1,10 @@
+---------------------
+colors:
+
+light gray #EBF5DF
+like image #e1deda
+mint #BAD4AA
+medium gray #D4D4AA
+light yellow #EDB458
+orange yellow #E8871E
+---------------------
